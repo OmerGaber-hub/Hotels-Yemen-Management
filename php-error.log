@@ -1,0 +1,31 @@
+[31-Dec-2025 01:50:05 Europe/Berlin] Booking Request Received: Array
+(
+    [hotelId] => h10
+    [hotelName] => منتجع سقطرى البيئي
+    [fullName] => احمد ناجي قاسم
+    [phone] => 7733734
+    [checkIn] => 2026-01-01
+    [checkOut] => 2026-01-02
+    [guests] => 1
+    [roomType] => Single
+    [totalPrice] => 180
+)
+
+[31-Dec-2025 01:50:05 Europe/Berlin] Session User ID: Not Set
+[31-Dec-2025 01:50:05 Europe/Berlin] Booking Failed: User not logged in
+[31-Dec-2025 02:01:03 Europe/Berlin] Booking Request Received: Array
+(
+    [hotelId] => h10
+    [hotelName] => منتجع سقطرى البيئي
+    [fullName] => ياسر
+    [phone] => 7733734
+    [checkIn] => 2026-01-01
+    [checkOut] => 2026-01-03
+    [guests] => 7
+    [roomType] => Suite
+    [totalPrice] => 900
+    [userId] => 10
+)
+
+[31-Dec-2025 02:01:03 Europe/Berlin] Session User ID: 10
+[31-Dec-2025 02:01:03 Europe/Berlin] Booking Success: BKG-5434
